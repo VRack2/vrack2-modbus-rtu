@@ -1,0 +1,17 @@
+{
+  "name": "vrack2-modbus-rtu",
+  "version": "0.0.1",
+  "description": "VRack2 vendor: Modbus RTU devices over vrack2-net.ConverterBus. CWT MB308L/MB318W, Ebyte AXCX4040, GTTH01, SNYUXN01H, Waveshare8D, WN90LP.",
+  "main": "list.json",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "register-map-test": "node test/register-map.cjs",
+    "test": "cd ../.. && for f in devices/vrack2-modbus-rtu/tests/*.js; do node ./run/run-test.js \"$f\" || exit 1; done"
+  },
+  "author": "Boris Bobylev",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "typescript": "^5.6.3"
+  }
+}

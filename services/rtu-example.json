@@ -1,0 +1,35 @@
+{
+  "devices": [
+    {
+      "id": "Provider",
+      "type": "vrack2-net.ConverterBus",
+      "options": {
+        "socket": {
+          "host": "127.0.0.1",
+          "port": 4001
+        },
+        "devices": 2,
+        "debug": false
+      }
+    },
+    {
+      "id": "CWT308",
+      "type": "vrack2-modbus-rtu.CWTMB308LRTU",
+      "options": {
+        "address": 1,
+        "countDI": 24
+      }
+    },
+    {
+      "id": "EBYTE1",
+      "type": "vrack2-modbus-rtu.EBYTEAXCX4040",
+      "options": {
+        "address": 2
+      }
+    }
+  ],
+  "connections": [
+    "Provider.dev1 -> CWT308.bus",
+    "Provider.dev2 -> EBYTE1.bus"
+  ]
+}
