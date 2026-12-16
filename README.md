@@ -1,3 +1,5 @@
+> Часть экосистемы VRack2. Основной репозиторий: [VRack2](https://github.com/VRack2/vrack2)
+
 # vrack2-modbus-rtu
 
 Modbus **RTU** устройства для VRack2: дискретные входы, реле, АЦП, метеостанции, регуляторы.
